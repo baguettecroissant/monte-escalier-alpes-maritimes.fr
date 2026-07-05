@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://monte-escalier-alpes-maritimes.fr/sitemap-index.xml

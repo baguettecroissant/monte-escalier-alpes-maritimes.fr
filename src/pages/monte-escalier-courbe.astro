@@ -1,0 +1,112 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import StepsForm from '../components/StepsForm.astro';
+import SchemaMarkup from '../components/SchemaMarkup.astro';
+
+const title = "Monte-Escalier Courbe sur Mesure Alpes-Maritimes (06) | Escaliers Tournants";
+const description = "Découvrez nos solutions de monte-escaliers courbes et tournants pour les villas azuréennes. Rails tubulaires double ou monorail sur mesure. Devis gratuits.";
+
+const breadcrumbItems = [
+  { label: "Accueil", href: "/" },
+  { label: "Monte-Escalier Courbe" }
+];
+
+const faqItems = [
+  {
+    q: "Qu'est-ce qu'un monte-escalier courbe ?",
+    a: "Contrairement au monte-escalier droit qui se déplace sur un rail rectiligne, le modèle courbe est équipé d'un rail cintré sur mesure pour suivre la trajectoire exacte de votre escalier (virages, paliers intermédiaires, colimaçon)."
+  },
+  {
+    q: "Peut-on l'installer sur un escalier très étroit ?",
+    a: "Oui. Les rails extra-fins et les sièges pliables (assise, accoudoirs, repose-pieds) permettent de libérer un passage maximum. Les options de pivotement automatique en haut et en bas facilitent l'embarquement sécurisé."
+  },
+  {
+    q: "Comment est fabriqué le rail ?",
+    a: "Le rail est conçu après une prise de mesures en 3D par un technicien chez vous. Il est fabriqué en usine avec une précision millimétrique, garantissant un déplacement fluide du siège sans à-coups."
+  }
+];
+---
+
+<Layout title={title} description={description}>
+  <SchemaMarkup
+    slot="head"
+    pageUrl="https://monte-escalier-alpes-maritimes.fr/monte-escalier-courbe/"
+    pageTitle={title}
+    pageDescription={description}
+    breadcrumbItems={breadcrumbItems}
+    faqItems={faqItems}
+  />
+  <Breadcrumb items={breadcrumbItems} />
+
+  <section style="padding: 50px 0 80px; background-color: var(--card-bg);">
+    <div class="container">
+      <div style="text-align: center; max-width: 800px; margin: 0 auto 50px;">
+        <span class="badge-pill" style="margin-bottom: 15px;">🌀 Conception sur Mesure</span>
+        <h1 style="font-family: var(--font-heading); font-size: 36px; font-weight: 800; color: var(--primary); margin-bottom: 15px;">
+          Monte-Escalier Courbe dans les Alpes-Maritimes
+        </h1>
+        <p style="font-size: 18px; color: var(--text-muted); line-height: 1.6;">
+          Les villas traditionnelles et bastides provençales du moyen-pays azuréen (Grasse, Mougins, Vence) ont souvent des escaliers courbes en pierre ou en marbre. Le monte-escalier tournant s'adapte à toutes ces configurations complexes.
+        </p>
+      </div>
+
+      <div class="two-column-layout" style="align-items: start;">
+        <!-- Left: Technical details -->
+        <div style="font-size: 18px; line-height: 1.7; color: var(--text);">
+          <h2 style="font-size: 24px; font-weight: 800; color: var(--primary); margin-top: 30px; margin-bottom: 15px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">
+            Une adaptation millimétrique à votre escalier
+          </h2>
+          <p style="margin-bottom: 15px;">
+            Chaque escalier courbe est unique. Qu'il possède un virage à 90°, plusieurs paliers intermédiaires, une rampe hélicoïdale (colimaçon) ou une pente variable, le rail de guidage doit être conçu <strong>100% sur mesure</strong>. 
+          </p>
+          <p style="margin-bottom: 20px;">
+            Les techniciens partenaires dans les Alpes-Maritimes utilisent des outils de numérisation 3D (photogrammétrie) pour modéliser votre cage d'escalier et fabriquer un rail parfaitement adapté qui réduit l'encombrement au minimum.
+          </p>
+
+          <h2 style="font-size: 24px; font-weight: 800; color: var(--primary); margin-top: 35px; margin-bottom: 15px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">
+            Double Rail vs Monorail : Deux technologies éprouvées
+          </h2>
+          <p style="margin-bottom: 15px;">
+            Il existe deux principales solutions techniques pour équiper les escaliers tournants :
+          </p>
+          <ul style="padding-left: 20px; margin-bottom: 20px; display: flex; flex-direction: column; gap: 10px;">
+            <li><strong>Le double rail tubulaire :</strong> Il se compose de deux tubes parallèles robustes. C'est le système historique, offrant une excellente stabilité, une très forte capacité de charge (jusqu'à 160 kg) et un déplacement très fluide dans les virages serrés.</li>
+            <li><strong>Le monorail ultra-fin :</strong> Il utilise un seul tube de guidage de diamètre réduit. Il est particulièrement apprécié pour son esthétique discrète et son encombrement minimal, libérant de l'espace dans les escaliers étroits de moins de 75 cm.</li>
+          </ul>
+
+          <h2 style="font-size: 24px; font-weight: 800; color: var(--primary); margin-top: 35px; margin-bottom: 15px; border-bottom: 2px solid var(--border-color); padding-bottom: 8px;">
+            Les options indispensables pour les escaliers courbes
+          </h2>
+          <p style="margin-bottom: 15px;">
+            Pour garantir un confort et une sécurité d'utilisation maximum, plusieurs équipements complémentaires sont préconisés :
+          </p>
+          <ul style="padding-left: 20px; margin-bottom: 25px; display: flex; flex-direction: column; gap: 8px;">
+            <li><strong>Le siège pivotant motorisé :</strong> Le siège pivote automatiquement en haut de l'escalier pour faire face au palier, vous permettant de vous lever en toute sécurité, le dos au vide.</li>
+            <li><strong>Le rail escamotable / coulissant :</strong> Si le bas de votre escalier débouche sur une porte ou un couloir passant, le bas du rail se replie automatiquement pour éliminer tout risque de trébuchement.</li>
+            <li><strong>La charge automatique en palier :</strong> Le monte-escalier recharge ses batteries à n'importe quel arrêt intermédiaire, assurant un fonctionnement continu même en cas de coupure de courant.</li>
+          </ul>
+
+          <div style="background: var(--primary-light); border: 2px solid var(--border-color); padding: 25px; border-radius: var(--radius-md); margin-top: 40px;">
+            <h3 style="font-size: 20px; font-weight: 800; color: var(--primary); margin-bottom: 15px;">🔍 Combien coûte l'installation ?</h3>
+            <p style="margin-bottom: 15px;">
+              Le prix d'un monte-escalier courbe est supérieur à celui d'un modèle droit en raison du travail de cintrage industriel. En moyenne, comptez :
+            </p>
+            <ul style="padding-left: 20px; display: flex; flex-direction: column; gap: 8px; margin-bottom: 15px;">
+              <li><strong>6 000 € à 9 000 € TTC</strong> pour un escalier avec un seul virage ou un palier intermédiaire simple.</li>
+              <li><strong>9 000 € à 12 000 € TTC</strong> pour des configurations multi-paliers complexes (sur plusieurs niveaux) ou des colimaçons étroits.</li>
+            </ul>
+            <p style="font-size: 15px; color: var(--text-muted); margin: 0;">
+              * Ces tarifs comprennent la pose et sont à réduire en fonction des aides financières de l'Anah (MaPrimeAdapt') et du crédit d'impôt.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div>
+          <StepsForm />
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
