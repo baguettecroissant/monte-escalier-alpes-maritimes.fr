@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://monte-escalier-alpes-maritimes.fr',
+  site: 'https://monte-escalier06.fr',
   output: 'static',
   adapter: cloudflare({
     imageService: 'passthrough'

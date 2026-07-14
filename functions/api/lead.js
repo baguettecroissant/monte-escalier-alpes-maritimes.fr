@@ -4,7 +4,7 @@
  */
 
 // ── Site-specific config (change per R&R site) ──
-const SITE_DOMAIN = 'monte-escalier-alpes-maritimes.fr';
+const SITE_DOMAIN = 'monte-escalier06.fr';
 const SITE_NICHE = 'monte-escalier';
 const DEPT_CODE = '06';
 const CP_PATTERN = /^06\d{3}$/;
